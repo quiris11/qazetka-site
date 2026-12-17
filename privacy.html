@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qazetka – Privacy Policy</title>
+<link rel="icon" href="img/favicon-32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="./">Qazetka</a></header>
+<main class="doc">
+<h1 id="qazetka--privacy-policy">Qazetka – Privacy Policy</h1>
+<p><strong>English</strong> · <a href="pl/privacy.html">Polski</a></p>
+<p>Last updated: 17 December 2026</p>
+<p>Qazetka is a browser extension that shows an article in a clean
+reading view, saves it as EPUB and keeps a list of saved articles. It
+has no server of its own and the author receives no data from it.</p>
+<h2 id="what-qazetka-reads">What Qazetka reads</h2>
+<ul>
+<li><strong>The page in the current tab</strong> – only when you click
+the Qazetka icon (or press Alt+Q). The page is processed in your browser
+to extract the article; it is not sent anywhere.</li>
+<li><strong>The "Qazetka" bookmark folder</strong> – only after you turn
+on bookmarks from the phone (the browser asks you for access to
+bookmarks; you can turn it off again), and only this folder (for
+articles sent from your phone through your browser's own bookmark sync).
+Qazetka opens each bookmarked page from a site you have allowed in a
+background tab, extracts the article as above, saves it and removes the
+bookmark. Other bookmarks are not read, and no bookmarks are sent
+anywhere.</li>
+<li><strong>Images of the article</strong> – the reader shows them, and
+when you create an EPUB, Qazetka downloads them from the servers that
+host them (as any web page showing them would). These requests are sent
+without a referrer.</li>
+</ul>
+<p>Qazetka has no access to any site until you give it. Clicking the
+icon (or Alt+Q) lets it read that one tab. Permanent access is given one
+site at a time, when you click "Add" or "Allow"; the list of these sites
+is in Qazetka's Settings (⚙ above the saved list), where you can remove
+them (also in the browser's extension settings).</p>
+<h2 id="what-qazetka-stores">What Qazetka stores</h2>
+<p>In the extension's storage in your browser, on this computer:</p>
+<ul>
+<li>the list of saved articles: title, author, date, address and text of
+each article (as shown in the reader), with the times it was saved and
+changed, the place where you stopped reading it (paragraph number and
+percent read), which of your lists it is on, and whether you marked it
+as a favourite or moved it to the archive;</li>
+<li>the names of your lists;</li>
+<li>marks of articles removed from the list (address and time, kept for
+180 days), so that a removed article does not come back from another
+browser;</li>
+<li>Qazetka's settings: text appearance (size, font, light or dark), the
+last open list, the list for articles from the phone, and the sites
+whose access you declined when making an EPUB (so that Qazetka does not
+ask again);</li>
+<li>if you connect Dropbox: the access keys to your Dropbox and the time
+of the last sync.</li>
+</ul>
+<p>Removing the extension deletes all of this. The <strong>Clear
+list</strong> button empties the list.</p>
+<h2 id="what-qazetka-sends-and-where">What Qazetka sends, and where</h2>
+<p><strong>Nothing, unless you connect Dropbox.</strong> Then, and only
+then:</p>
+<ul>
+<li>the saved articles, the names of your lists and the marks of removed
+articles (the same data as above, without Qazetka's settings and the
+Dropbox keys) are kept in the file <code>qazetka-lista.json</code> in
+the app folder of <strong>your own</strong> Dropbox account (inside the
+Apps folder), and every browser connected to the same account merges its
+own list with this file;</li>
+<li>Qazetka has access only to its own app folder, not to the rest of
+your Dropbox;</li>
+<li>the data goes straight from your browser to Dropbox; the author of
+Qazetka has no access to it. Dropbox's own privacy policy applies to
+files kept there.</li>
+</ul>
+<p>You can stop it at any time: <strong>Disconnect</strong> in Qazetka
+(the list stays in the browser and in Dropbox), and remove the access in
+your Dropbox account settings (Connected apps). In Firefox, Qazetka asks
+for permission to send this data when you connect Dropbox; you can
+withdraw it in Add-ons → Qazetka → Permissions, and syncing stops.</p>
+<h2 id="what-qazetka-does-not-do">What Qazetka does not do</h2>
+<ul>
+<li>no analytics, tracking, advertising or cookies of its own;</li>
+<li>no selling or sharing of data with anyone;</li>
+<li>no code loaded from the internet – all code is in the extension
+package.</li>
+</ul>
+<h2 id="contact">Contact</h2>
+<p>Questions and reports: open an issue in Qazetka's repository on
+GitHub.</p>
+</main>
+<footer><a href="./">Qazetka</a></footer>
+</div>
+</body>
+</html>

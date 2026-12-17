@@ -1,0 +1,122 @@
+/* Qazetka – strona domowa. Kolory i czcionki jak w samej wtyczce; bez czcionek z sieci. */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #1a1208;
+  --paper: #f5f0e8;
+  --muted: #665b4a;
+  --accent: #b5451b;
+  --accent-hover: #9c3a16;
+  --border: #cbbfa8;
+  --edge: #94846b;
+  --note: #efe5d6;
+  --serif: 'Source Serif 4', Georgia, serif;
+  --head: 'Playfair Display', Georgia, serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #e8e0d2;
+    --paper: #1d1b18;
+    --muted: #a89d8a;
+    --accent: #e3825a;
+    --accent-hover: #f0956e;
+    --border: #3e3931;
+    --edge: #7a705f;
+    --note: #2f2822;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.65;
+}
+a { color: var(--accent); }
+a:hover { color: var(--accent-hover); }
+
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+header.top {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 10px 20px; padding: 28px 0 0;
+}
+.logo {
+  font-family: var(--head); font-size: 13px; letter-spacing: 0.25em;
+  text-transform: uppercase; color: var(--accent); text-decoration: none; white-space: nowrap;
+}
+.logo::before { content: '■ '; color: var(--muted); }
+nav.top a {
+  font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; margin-left: 20px; white-space: nowrap;
+}
+nav.top a:first-child { margin-left: 0; }
+@media (max-width: 560px) {
+  nav.top a { margin-left: 14px; letter-spacing: 0.06em; }
+}
+nav.top a:hover { color: var(--accent); }
+
+.hero { text-align: center; padding: 56px 0 32px; }
+.hero img.icon { width: 96px; height: 96px; border-radius: 18px; }
+.hero h1 {
+  font-family: var(--head); font-size: clamp(38px, 7vw, 56px); line-height: 1.1;
+  margin: 20px 0 12px;
+}
+.hero p.tagline { font-size: clamp(19px, 2.6vw, 23px); color: var(--muted); max-width: 620px; margin: 0 auto; }
+
+.install { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 32px 0 8px; }
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 3px;
+  font-size: 16px; letter-spacing: 0.04em; text-decoration: none;
+  border: 1.5px solid var(--edge); color: var(--ink);
+}
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn.primary { background: #b5451b; border-color: #b5451b; color: white; }
+.btn.primary:hover { background: #9c3a16; border-color: #9c3a16; color: white; }
+.btn.soon { opacity: 0.55; pointer-events: none; }
+.install-note { text-align: center; font-size: 15px; color: var(--muted); }
+
+figure.shot { margin: 40px 0; }
+figure.shot img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--border); border-radius: 6px;
+  box-shadow: 0 10px 40px rgba(26, 18, 8, 0.12);
+}
+figure.shot figcaption { text-align: center; font-size: 15px; color: var(--muted); margin-top: 10px; }
+
+h2 {
+  font-family: var(--head); font-size: 30px; line-height: 1.25;
+  margin: 64px 0 20px; padding-top: 28px; border-top: 1px solid var(--border);
+}
+h3 { font-family: var(--head); font-size: 20px; margin-bottom: 6px; }
+
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 28px 36px; }
+.features p { font-size: 16.5px; color: var(--ink); }
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px; }
+.gallery figure.shot { margin: 0; }
+
+.note {
+  background: var(--note); border-left: 3px solid var(--accent);
+  padding: 18px 22px; margin: 20px 0; font-size: 16.5px;
+}
+.note p + p { margin-top: 8px; }
+ul.plain { padding-left: 1.2em; }
+ul.plain li { margin: 6px 0; }
+
+footer {
+  margin: 72px 0 0; padding: 28px 0 48px; border-top: 1px solid var(--border);
+  font-size: 14px; color: var(--muted); text-align: center;
+}
+footer a { color: var(--muted); }
+
+/* Polityka prywatności (z PRIVACY.md) */
+.doc { max-width: 720px; margin: 0 auto; padding: 32px 0 0; }
+.doc h1 { font-family: var(--head); font-size: 40px; line-height: 1.15; margin: 24px 0 8px; }
+.doc h2 { font-size: 24px; margin: 40px 0 12px; padding-top: 20px; }
+.doc p, .doc ul { margin: 12px 0; font-size: 17px; }
+.doc ul { padding-left: 1.3em; }
+.doc li { margin: 6px 0; }
+.doc code { font-size: 0.9em; background: var(--note); padding: 1px 5px; border-radius: 3px; }
