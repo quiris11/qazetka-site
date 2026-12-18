@@ -7,3 +7,5 @@ Strona domowa wtyczki Qazetka (GitHub Pages pod adresem z pliku `CNAME`).
   z `PRIVACY.md` i `PRIVACY.pl.md` (główna wersja polityki jest w repozytorium wtyczki; po każdej
   jej zmianie uruchomić skrypt jeszcze raz). Potrzebny pandoc.
 - Po publikacji w sklepach: w obu `index.html` wpisać adresy w przyciskach i usunąć `class="soon"`.
+- `googlec3d5c12a4cec75ca.html` – potwierdzenie własności qazetka.blaut.biz w Google Search Console
+  (potrzebne do „Oficjalnego URL” w Chrome Web Store). Nie usuwać.
