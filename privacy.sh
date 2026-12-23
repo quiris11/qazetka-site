@@ -15,7 +15,9 @@ page() { # page <plik.md> <wynik.html> <lang> <css> <strona główna> <tytuł>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$6</title>
-<link rel="icon" href="$4img/favicon-32.png">
+<link rel="icon" href="$4img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="$4img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="$4img/apple-touch-icon.png" sizes="180x180">
 <link rel="stylesheet" href="$4style.css">
 </head>
 <body>
