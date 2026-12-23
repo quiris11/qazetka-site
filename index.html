@@ -9,6 +9,12 @@
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" hreflang="en" href="https://qazetka.blaut.biz/">
 <link rel="alternate" hreflang="pl" href="https://qazetka.blaut.biz/pl/">
+<script>
+// Przeglądarka po polsku → polska strona. Nie, gdy ktoś sam wybrał angielską (link „English”
+// prowadzi do ./#en) albo przechodzi między podstronami. Nic nie jest zapisywane.
+if (/^pl\b/i.test(navigator.language || '') && !location.hash && document.referrer.indexOf(location.origin + '/') !== 0)
+  location.replace('pl/');
+</script>
 <meta property="og:title" content="Qazetka">
 <meta property="og:description" content="A clean reading view, a read-it-later list and EPUB e-books from articles. Free browser extension for Chrome and Firefox.">
 <meta property="og:image" content="https://qazetka.blaut.biz/img/en-2-article.png">
