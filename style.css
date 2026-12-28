@@ -102,7 +102,6 @@ nav.top a:hover { color: var(--accent); }
 .btn:hover { border-color: var(--accent); color: var(--accent); }
 .btn.primary { background: #b5451b; border-color: #b5451b; color: white; }
 .btn.primary:hover { background: #9c3a16; border-color: #9c3a16; color: white; }
-.btn.soon { opacity: 0.55; pointer-events: none; }
 .install-note { text-align: center; font-size: 15px; color: var(--muted); }
 
 figure.shot { margin: 40px 0; }
