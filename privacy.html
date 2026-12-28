@@ -15,35 +15,47 @@
 <main class="doc">
 <h1 id="qazetka--privacy-policy">Qazetka – Privacy Policy</h1>
 <p><strong>English</strong> · <a href="pl/privacy.html">Polski</a></p>
-<p>Last updated: 17 December 2026</p>
+<p>Last updated: 28 December 2026</p>
 <p>Qazetka is a browser extension that shows an article in a clean
 reading view, saves it as EPUB and keeps a list of saved articles. It
 has no server of its own and the author receives no data from it.</p>
 <h2 id="what-qazetka-reads">What Qazetka reads</h2>
 <ul>
 <li><strong>The page in the current tab</strong> – only when you click
-the Qazetka icon (or press Alt+Q). The page is processed in your browser
-to extract the article; it is not sent anywhere.</li>
+the Qazetka icon, press Alt+Q or choose "Save this page to Qazetka" from
+the right-click menu. The icon opens your saved list with the open page
+shown above it, Alt+Q opens the article straight away, and the menu
+saves it. The page is processed in your browser to extract the article;
+the page itself is not sent anywhere.</li>
+<li><strong>A linked page</strong> – only when you choose "Save link to
+Qazetka" from the right-click menu. Qazetka opens that page in a
+background tab, extracts the article as above, saves it and closes the
+tab.</li>
 <li><strong>The "Qazetka" bookmark folder</strong> – only after you turn
-on bookmarks from the phone (the browser asks you for access to
-bookmarks; you can turn it off again), and only this folder (for
-articles sent from your phone through your browser's own bookmark sync).
-Qazetka opens each bookmarked page from a site you have allowed in a
-background tab, extracts the article as above, saves it and removes the
-bookmark. Other bookmarks are not read, and no bookmarks are sent
-anywhere.</li>
+on bookmarks from the phone in Qazetka on a computer (the browser asks
+you for access to bookmarks; you can turn it off again), and only this
+folder (for articles sent from your phone through your browser's own
+bookmark sync). Qazetka opens each bookmarked page from a site you have
+allowed in a background tab, extracts the article as above, saves it and
+removes the bookmark. Other bookmarks are not read, and no bookmarks are
+sent anywhere.</li>
 <li><strong>Images of the article</strong> – the reader shows them, and
 when you create an EPUB, Qazetka downloads them from the servers that
 host them (as any web page showing them would). These requests are sent
-without a referrer.</li>
+without a referrer, but, as with any web page, the servers can see your
+IP address.</li>
 </ul>
-<p>Qazetka has no access to any site until you give it. Clicking the
-icon (or Alt+Q) lets it read that one tab. Permanent access is given one
-site at a time, when you click "Add" or "Allow"; the list of these sites
-is in Qazetka's Settings (⚙ above the saved list), where you can remove
-them (also in the browser's extension settings).</p>
+<p>Qazetka has no access to any site until you give it. The icon, Alt+Q
+and "Save this page to Qazetka" let it read that one tab. Permanent
+access covers only the sites named in the browser's question (one or
+several at once), and only if you agree. The browser asks when you click
+"Add" or "Allow", create an EPUB with images from sites not yet on the
+list, or save a link. The list of these sites is in Qazetka's Settings
+(⚙ above the saved list), where you can remove them (also in the
+browser's extension settings).</p>
 <h2 id="what-qazetka-stores">What Qazetka stores</h2>
-<p>In the extension's storage in your browser, on this computer:</p>
+<p>In the extension's storage in your browser, on this computer or
+phone:</p>
 <ul>
 <li>the list of saved articles: title, author, date, address and text of
 each article (as shown in the reader), with the times it was saved and
@@ -57,15 +69,21 @@ browser;</li>
 <li>Qazetka's settings: text appearance (size, font, light or dark), the
 last open list, the list for articles from the phone, and the sites
 whose access you declined when making an EPUB (so that Qazetka does not
-ask again);</li>
+ask again), and whether you hid the note about the Alt+Q shortcut;</li>
 <li>if you connect Dropbox: the access keys to your Dropbox and the time
 of the last sync.</li>
 </ul>
 <p>Removing the extension deletes all of this. The <strong>Clear
-list</strong> button empties the list.</p>
+list</strong> button empties the list you have open (articles in the
+archive stay). Two copies stay until you delete them yourself: the file
+in your Dropbox, if you connected it (see below), and any file you made
+with <strong>Save list to file</strong> – it holds your articles, list
+names and marks of removed articles, and is saved in your downloads.</p>
 <h2 id="what-qazetka-sends-and-where">What Qazetka sends, and where</h2>
-<p><strong>Nothing, unless you connect Dropbox.</strong> Then, and only
-then:</p>
+<p><strong>None of your data, unless you connect Dropbox.</strong>
+Without it, Qazetka only downloads the images of articles and opens the
+pages you chose to save, as described above. After you connect
+Dropbox:</p>
 <ul>
 <li>the saved articles, the names of your lists and the marks of removed
 articles (the same data as above, without Qazetka's settings and the
@@ -81,8 +99,10 @@ files kept there.</li>
 </ul>
 <p>You can stop it at any time: <strong>Disconnect</strong> in Qazetka
 (the list stays in the browser and in Dropbox), and remove the access in
-your Dropbox account settings (Connected apps). In Firefox, Qazetka asks
-for permission to send this data when you connect Dropbox; you can
+your Dropbox account settings (Connected apps). To delete the list from
+Dropbox as well, first disconnect every browser, then delete the file
+<code>qazetka-lista.json</code> in your Dropbox. In Firefox, Qazetka
+asks for permission to send this data when you connect Dropbox; you can
 withdraw it in Add-ons → Qazetka → Permissions, and syncing stops.</p>
 <h2 id="what-qazetka-does-not-do">What Qazetka does not do</h2>
 <ul>

@@ -16,35 +16,47 @@
 <h1 id="qazetka--polityka-prywatności">Qazetka – polityka
 prywatności</h1>
 <p><a href="../privacy.html">English</a> · <strong>Polski</strong></p>
-<p>Ostatnia zmiana: 17 grudnia 2026</p>
+<p>Ostatnia zmiana: 28 grudnia 2026</p>
 <p>Qazetka to wtyczka do przeglądarki, która pokazuje artykuł w czystym
 widoku do czytania, zapisuje go jako EPUB i prowadzi listę odłożonych
 artykułów. Nie ma własnego serwera, a jej autor nie dostaje od niej
 żadnych danych.</p>
 <h2 id="co-qazetka-czyta">Co Qazetka czyta</h2>
 <ul>
-<li><strong>Stronę w bieżącej karcie</strong> – tylko po kliknięciu
-ikony Qazetki (albo Alt+Q). Strona jest przetwarzana w przeglądarce,
-żeby wyciągnąć z niej artykuł; nigdzie nie jest wysyłana.</li>
+<li><strong>Stronę w bieżącej karcie</strong> – tylko gdy klikniesz
+ikonę Qazetki, naciśniesz Alt+Q albo wybierzesz „Odłóż tę stronę w
+Qazetce” z menu prawego przycisku. Ikona otwiera listę odłożonych, a nad
+nią pokazuje otwartą stronę, Alt+Q otwiera od razu artykuł, a menu go
+odkłada. Strona jest przetwarzana w przeglądarce, żeby wyciągnąć z niej
+artykuł; sama strona nigdzie nie jest wysyłana.</li>
+<li><strong>Stronę z linku</strong> – tylko gdy wybierzesz „Odłóż link w
+Qazetce” z menu prawego przycisku. Qazetka otwiera tę stronę w karcie w
+tle, wyciąga z niej artykuł jak wyżej, odkłada go i zamyka kartę.</li>
 <li><strong>Folder zakładek „Qazetka”</strong> – dopiero gdy włączysz
-zakładki z telefonu (przeglądarka zapyta o dostęp do zakładek; można go
-znów wyłączyć), i tylko ten folder (na artykuły wysłane z telefonu przez
-synchronizację zakładek Twojej przeglądarki). Qazetka otwiera każdą
-stronę z zakładki z serwisu, na który pozwoliłeś, w karcie w tle,
-wyciąga z niej artykuł jak wyżej, odkłada go i usuwa zakładkę. Innych
-zakładek nie czyta, a żadnych zakładek nigdzie nie wysyła.</li>
+zakładki z telefonu w Qazetce na komputerze (przeglądarka zapyta o
+dostęp do zakładek; można go znów wyłączyć), i tylko ten folder (na
+artykuły wysłane z telefonu przez synchronizację zakładek Twojej
+przeglądarki). Qazetka otwiera każdą stronę z zakładki z serwisu, na
+który pozwoliłeś, w karcie w tle, wyciąga z niej artykuł jak wyżej,
+odkłada go i usuwa zakładkę. Innych zakładek nie czyta, a żadnych
+zakładek nigdzie nie wysyła.</li>
 <li><strong>Obrazki artykułu</strong> – czytnik je pokazuje, a przy
 tworzeniu EPUB-a Qazetka pobiera je z serwerów, na których leżą (tak jak
 każda strona, która je wyświetla). Te zapytania idą bez adresu strony, z
-której pochodzą (bez „referrera”).</li>
+której pochodzą (bez „referrera”), ale serwery widzą Twój adres IP, jak
+przy każdej stronie internetowej.</li>
 </ul>
-<p>Qazetka nie ma dostępu do żadnego serwisu, dopóki go nie dasz.
-Kliknięcie ikony (albo Alt+Q) pozwala jej odczytać tę jedną kartę. Stały
-dostęp dajesz po jednym serwisie, przyciskiem „Dodaj” albo „Zezwól”;
-lista tych serwisów jest w Ustawieniach Qazetki (⚙ nad listą odłożonych)
+<p>Qazetka nie ma dostępu do żadnego serwisu, dopóki go nie dasz. Ikona,
+Alt+Q i „Odłóż tę stronę w Qazetce” pozwalają jej odczytać tę jedną
+kartę. Stały dostęp Qazetka dostaje tylko do serwisów wymienionych w
+pytaniu przeglądarki (jednego albo kilku naraz) i tylko, gdy się
+zgodzisz. Przeglądarka pyta, gdy klikniesz „Dodaj” albo „Zezwól”,
+tworzysz EPUB z obrazkami z serwisów spoza listy albo odkładasz link.
+Lista tych serwisów jest w Ustawieniach Qazetki (⚙ nad listą odłożonych)
 i można z niej usuwać (także w ustawieniach wtyczek przeglądarki).</p>
 <h2 id="co-qazetka-przechowuje">Co Qazetka przechowuje</h2>
-<p>W pamięci wtyczki w Twojej przeglądarce, na tym komputerze:</p>
+<p>W pamięci wtyczki w Twojej przeglądarce, na tym komputerze albo
+telefonie:</p>
 <ul>
 <li>listę odłożonych artykułów: tytuł, autor, data, adres i treść
 każdego artykułu (w postaci z czytnika), czas odłożenia i zmiany,
@@ -57,15 +69,21 @@ go jako ulubiony albo przeniosłeś do archiwum;</li>
 <li>ustawienia Qazetki: wygląd tekstu (wielkość, czcionka, jasny albo
 ciemny), ostatnio otwartą listę, listę na artykuły z telefonu i serwisy,
 którym odmówiłeś dostępu przy tworzeniu EPUB-a (żeby Qazetka nie pytała
-o nie ponownie);</li>
+o nie ponownie), oraz to, że pasek o skrócie Alt+Q został ukryty;</li>
 <li>po połączeniu Dropboxa: klucze dostępu do Twojego Dropboxa i czas
 ostatniej synchronizacji.</li>
 </ul>
 <p>Usunięcie wtyczki kasuje to wszystko. Przycisk <strong>Wyczyść
-listę</strong> opróżnia listę.</p>
+listę</strong> opróżnia otwartą listę (artykuły w archiwum zostają).
+Dwie kopie zostają, dopóki sam ich nie skasujesz: plik w Twoim
+Dropboxie, jeśli go połączysz (zob. niżej), oraz plik zrobiony
+przyciskiem <strong>Zapisz listę do pliku</strong> – są w nim artykuły,
+nazwy list i ślady usuniętych artykułów, a trafia do pobranych.</p>
 <h2 id="co-qazetka-wysyła-i-dokąd">Co Qazetka wysyła i dokąd</h2>
-<p><strong>Nic, dopóki nie połączysz Dropboxa.</strong> Wtedy i tylko
-wtedy:</p>
+<p><strong>Żadnych Twoich danych, dopóki nie połączysz
+Dropboxa.</strong> Bez niego Qazetka tylko pobiera obrazki artykułów i
+otwiera strony, które każesz jej odłożyć, jak opisano wyżej. Po
+połączeniu Dropboxa:</p>
 <ul>
 <li>odłożone artykuły, nazwy Twoich list i ślady usuniętych artykułów
 (te same dane co wyżej, bez ustawień Qazetki i kluczy Dropboxa) są
@@ -81,10 +99,12 @@ Dropboxa.</li>
 </ul>
 <p>Możesz to w każdej chwili zatrzymać: <strong>Odłącz</strong> w
 Qazetce (lista zostaje w przeglądarce i w Dropboxie) oraz usunięcie
-dostępu w ustawieniach konta Dropbox (Połączone aplikacje). W Firefoksie
-Qazetka prosi o zgodę na wysyłanie tych danych przy łączeniu Dropboxa;
-możesz ją cofnąć w Dodatki → Qazetka → Uprawnienia – synchronizacja
-wtedy staje.</p>
+dostępu w ustawieniach konta Dropbox (Połączone aplikacje). Żeby
+skasować listę także z Dropboxa, najpierw odłącz wszystkie przeglądarki,
+a potem usuń w Dropboxie plik <code>qazetka-lista.json</code>. W
+Firefoksie Qazetka prosi o zgodę na wysyłanie tych danych przy łączeniu
+Dropboxa; możesz ją cofnąć w Dodatki → Qazetka → Uprawnienia –
+synchronizacja wtedy staje.</p>
 <h2 id="czego-qazetka-nie-robi">Czego Qazetka nie robi</h2>
 <ul>
 <li>żadnych statystyk, śledzenia, reklam ani własnych ciasteczek;</li>
