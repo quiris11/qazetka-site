@@ -102,6 +102,13 @@ nav.top a:hover { color: var(--accent); }
 .btn:hover { border-color: var(--accent); color: var(--accent); }
 .btn.primary { background: #b5451b; border-color: #b5451b; color: white; }
 .btn.primary:hover { background: #9c3a16; border-color: #9c3a16; color: white; }
+.browsers {
+  display: grid; grid-template-columns: auto auto; justify-content: center; gap: 4px 14px;
+  margin: 22px 0 10px; font-size: 16px;
+}
+.browsers div { display: contents; }
+.browsers dt { text-align: right; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); align-self: baseline; }
+.browsers dd { margin: 0; text-align: left; align-self: baseline; }
 .install-note { text-align: center; font-size: 15px; color: var(--muted); }
 
 figure.shot { margin: 40px 0; }
